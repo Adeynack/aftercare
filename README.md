@@ -17,7 +17,9 @@ gem "aftercare"
 ## Usage
 
 ```sh
-aftercare --help
+aftercare run-procfile Procfile   # run the processes defined in a Procfile
+aftercare --help                  # list commands
+aftercare run-procfile --help     # help for one command
 aftercare --version
 ```
 
