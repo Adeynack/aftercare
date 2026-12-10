@@ -1,0 +1,22 @@
+# Import your own shared configuration here, e.g.:
+# inherit_from:
+#   - .rubocop-base.yml
+# or
+# inherit_gem:
+#   my-rubocop-config: config/default.yml
+
+AllCops:
+  TargetRubyVersion: 3.1
+  NewCops: enable
+  SuggestExtensions: false
+  Exclude:
+    - "vendor/**/*"
+    - "pkg/**/*"
+    - "tmp/**/*"
+
+# Same defaults `bundle gem` generates; your imported config can override them.
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+Style/StringLiteralsInInterpolation:
+  EnforcedStyle: double_quotes
