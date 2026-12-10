@@ -8,10 +8,10 @@ Gem::Specification.new do |spec|
   spec.authors = ["Adeynack"]
   spec.email = ["Adeynack@users.noreply.github.com"]
 
-  spec.summary = "TODO: Write a short summary of what aftercare does."
+  spec.summary = "The aftercare command-line tool."
   spec.homepage = "https://github.com/Adeynack/aftercare"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.1"
+  spec.required_ruby_version = ">= 3.3"
 
   spec.metadata["homepage_uri"] = spec.homepage
   spec.metadata["source_code_uri"] = spec.homepage
