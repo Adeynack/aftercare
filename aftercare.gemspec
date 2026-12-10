@@ -8,8 +8,8 @@ Gem::Specification.new do |spec|
   spec.authors = ["Adeynack"]
   spec.email = ["Adeynack@users.noreply.github.com"]
 
-  spec.summary = "The aftercare command-line tool."
-  spec.homepage = "https://github.com/Adeynack/aftercare"
+  spec.summary = "CLI tool for running local workflows using TMUX as an interface."
+  spec.homepage = "https://github.com/adeynack/aftercare"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.3"
 
